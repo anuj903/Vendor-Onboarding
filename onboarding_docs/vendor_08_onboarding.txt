@@ -1,0 +1,53 @@
+Vendor Name: Global Precision Engineering Pvt Ltd
+Vendor Type: Manufacturing
+Years in Operation: 12
+
+--- LEGAL & REGULATORY ---
+PAN Available: Yes
+GST Registered: Yes
+CIN / LLP Number Provided: Yes
+Registered Address Provided: Yes
+Any Legal Disputes Declared: No
+
+--- FINANCIALS ---
+Turnover Last 3 Years (INR Cr): 250, 275, 300
+Profit Trend (Last 3 Years): Increasing
+Net Worth Positive: Yes
+Debt-to-Equity Ratio: 0.4
+Audited Financials Submitted: Yes
+
+--- CERTIFICATIONS ---
+ISO 9001 Certified: Yes
+IATF 16949 Certified: Yes
+ISO 14001 Certified: Yes
+ISO 45001 Certified: Yes
+Certification Expiry Valid: Yes
+
+--- MANUFACTURING & CAPABILITY ---
+Manufacturing Location: Bangalore
+Installed Capacity Adequate: Yes
+Critical Automotive Parts Experience: Yes
+Automation Level: High
+Industry 4.0 Adoption: Yes
+
+--- SUSTAINABILITY & ESG ---
+Environmental Policy Documented: Yes
+Energy Usage Monitoring: Yes
+Waste Management Process Defined: Yes
+Child Labor Compliance Declared: Yes
+Code of Conduct Accepted: Yes
+
+--- IT & DIGITAL READINESS ---
+ERP System Implemented: Yes
+SAP Compatibility: Yes
+Cybersecurity Policy Available: Yes
+
+--- EXPERIENCE & REFERENCES ---
+Automotive OEM Experience: Yes
+Existing OEM Customers Listed: Yes
+Years of Automotive Experience: 10
+
+--- DECLARATIONS ---
+Conflict of Interest Declared: No
+Blacklisting History: No
+Information Accuracy Declaration Accepted: Yes

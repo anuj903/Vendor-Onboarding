@@ -1,0 +1,53 @@
+Vendor Name: Omkar Precision Forgings Ltd
+Vendor Type: Manufacturing
+Years in Operation: 7
+
+--- LEGAL & REGULATORY ---
+PAN Available: Yes
+GST Registered: Yes
+CIN / LLP Number Provided: Yes
+Registered Address Provided: Yes
+Any Legal Disputes Declared: No
+
+--- FINANCIALS ---
+Turnover Last 3 Years (INR Cr): 95, 110, 130
+Profit Trend (Last 3 Years): Stable
+Net Worth Positive: Yes
+Debt-to-Equity Ratio: 0.8
+Audited Financials Submitted: Yes
+
+--- CERTIFICATIONS ---
+ISO 9001 Certified: Yes
+IATF 16949 Certified: Yes
+ISO 14001 Certified: Yes
+ISO 45001 Certified: No
+Certification Expiry Valid: Yes
+
+--- MANUFACTURING & CAPABILITY ---
+Manufacturing Location: Sanand
+Installed Capacity Adequate: Yes
+Critical Automotive Parts Experience: Yes
+Automation Level: Medium
+Industry 4.0 Adoption: Partial
+
+--- SUSTAINABILITY & ESG ---
+Environmental Policy Documented: Yes
+Energy Usage Monitoring: Partial
+Waste Management Process Defined: Yes
+Child Labor Compliance Declared: Yes
+Code of Conduct Accepted: Yes
+
+--- IT & DIGITAL READINESS ---
+ERP System Implemented: Yes
+SAP Compatibility: Yes
+Cybersecurity Policy Available: Yes
+
+--- EXPERIENCE & REFERENCES ---
+Automotive OEM Experience: Yes
+Existing OEM Customers Listed: Yes
+Years of Automotive Experience: 5
+
+--- DECLARATIONS ---
+Conflict of Interest Declared: No
+Blacklisting History: No
+Information Accuracy Declaration Accepted: Yes

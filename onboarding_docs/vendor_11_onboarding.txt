@@ -1,0 +1,53 @@
+Vendor Name: Emerging Auto Parts Industries
+Vendor Type: Manufacturing
+Years in Operation: 4
+
+--- LEGAL & REGULATORY ---
+PAN Available: Yes
+GST Registered: Yes
+CIN / LLP Number Provided: Yes
+Registered Address Provided: Yes
+Any Legal Disputes Declared: No
+
+--- FINANCIALS ---
+Turnover Last 3 Years (INR Cr): 45, 55, 65
+Profit Trend (Last 3 Years): Increasing
+Net Worth Positive: Yes
+Debt-to-Equity Ratio: 1.2
+Audited Financials Submitted: Yes
+
+--- CERTIFICATIONS ---
+ISO 9001 Certified: Yes
+IATF 16949 Certified: Yes
+ISO 14001 Certified: No
+ISO 45001 Certified: No
+Certification Expiry Valid: Yes
+
+--- MANUFACTURING & CAPABILITY ---
+Manufacturing Location: Faridabad
+Installed Capacity Adequate: Partial
+Critical Automotive Parts Experience: Yes
+Automation Level: Low
+Industry 4.0 Adoption: No
+
+--- SUSTAINABILITY & ESG ---
+Environmental Policy Documented: Partial
+Energy Usage Monitoring: No
+Waste Management Process Defined: Yes
+Child Labor Compliance Declared: Yes
+Code of Conduct Accepted: Yes
+
+--- IT & DIGITAL READINESS ---
+ERP System Implemented: Yes
+SAP Compatibility: No
+Cybersecurity Policy Available: No
+
+--- EXPERIENCE & REFERENCES ---
+Automotive OEM Experience: Yes
+Existing OEM Customers Listed: No
+Years of Automotive Experience: 2
+
+--- DECLARATIONS ---
+Conflict of Interest Declared: No
+Blacklisting History: No
+Information Accuracy Declaration Accepted: Yes

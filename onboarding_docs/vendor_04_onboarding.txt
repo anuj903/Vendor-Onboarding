@@ -1,0 +1,53 @@
+Vendor Name: Rapid Machining Works
+Vendor Type: Manufacturing
+Years in Operation: 3
+
+--- LEGAL & REGULATORY ---
+PAN Available: No
+GST Registered: Yes
+CIN / LLP Number Provided: No
+Registered Address Provided: Yes
+Any Legal Disputes Declared: Yes
+
+--- FINANCIALS ---
+Turnover Last 3 Years (INR Cr): 25, 22, 18
+Profit Trend (Last 3 Years): Declining
+Net Worth Positive: No
+Debt-to-Equity Ratio: 2.8
+Audited Financials Submitted: No
+
+--- CERTIFICATIONS ---
+ISO 9001 Certified: No
+IATF 16949 Certified: No
+ISO 14001 Certified: No
+ISO 45001 Certified: No
+Certification Expiry Valid: NA
+
+--- MANUFACTURING & CAPABILITY ---
+Manufacturing Location: Unspecified
+Installed Capacity Adequate: No
+Critical Automotive Parts Experience: No
+Automation Level: Low
+Industry 4.0 Adoption: No
+
+--- SUSTAINABILITY & ESG ---
+Environmental Policy Documented: No
+Energy Usage Monitoring: No
+Waste Management Process Defined: No
+Child Labor Compliance Declared: No
+Code of Conduct Accepted: No
+
+--- IT & DIGITAL READINESS ---
+ERP System Implemented: No
+SAP Compatibility: No
+Cybersecurity Policy Available: No
+
+--- EXPERIENCE & REFERENCES ---
+Automotive OEM Experience: No
+Existing OEM Customers Listed: No
+Years of Automotive Experience: 1
+
+--- DECLARATIONS ---
+Conflict of Interest Declared: Yes
+Blacklisting History: Yes
+Information Accuracy Declaration Accepted: No

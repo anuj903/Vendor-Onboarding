@@ -1,0 +1,53 @@
+Vendor Name: BluePeak Electronics Systems
+Vendor Type: Electronics
+Years in Operation: 6
+
+--- LEGAL & REGULATORY ---
+PAN Available: Yes
+GST Registered: Yes
+CIN / LLP Number Provided: Yes
+Registered Address Provided: Yes
+Any Legal Disputes Declared: No
+
+--- FINANCIALS ---
+Turnover Last 3 Years (INR Cr): 70, 75, 78
+Profit Trend (Last 3 Years): Stable
+Net Worth Positive: Yes
+Debt-to-Equity Ratio: 1.1
+Audited Financials Submitted: Yes
+
+--- CERTIFICATIONS ---
+ISO 9001 Certified: Yes
+IATF 16949 Certified: No
+ISO 14001 Certified: Yes
+ISO 45001 Certified: Yes
+Certification Expiry Valid: Yes
+
+--- MANUFACTURING & CAPABILITY ---
+Manufacturing Location: Chennai
+Installed Capacity Adequate: Yes
+Critical Automotive Parts Experience: Partial
+Automation Level: Medium
+Industry 4.0 Adoption: Partial
+
+--- SUSTAINABILITY & ESG ---
+Environmental Policy Documented: Yes
+Energy Usage Monitoring: Yes
+Waste Management Process Defined: Yes
+Child Labor Compliance Declared: Yes
+Code of Conduct Accepted: Yes
+
+--- IT & DIGITAL READINESS ---
+ERP System Implemented: Yes
+SAP Compatibility: Partial
+Cybersecurity Policy Available: Yes
+
+--- EXPERIENCE & REFERENCES ---
+Automotive OEM Experience: Partial
+Existing OEM Customers Listed: Yes
+Years of Automotive Experience: 3
+
+--- DECLARATIONS ---
+Conflict of Interest Declared: No
+Blacklisting History: No
+Information Accuracy Declaration Accepted: Yes
