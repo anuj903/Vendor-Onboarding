@@ -1,5 +1,4 @@
 AI-Assisted Vendor Onboarding Review:
-git clone https://github.com/anuj-gaikwad-3/vendor-onboarding-ai.git
 
 This project demonstrates an AI-assisted vendor onboarding review system for an automotive OEM.
 
